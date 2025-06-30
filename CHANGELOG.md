@@ -1,5 +1,7 @@
 # OpenCore Legacy Patcher changelog
 
+## 3.0.0
+
 ## 2.4.1
 - Switch installer source to AppleDB
   - Resolves missing or incorrect installers showing up when downloading an installer
